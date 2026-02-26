@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "date": "2026-02-26T11:19:59.600370",
+      "difficulty": "easy",
+      "planned_duration": 60,
+      "actual_duration": 15.27,
+      "speed": 0,
+      "accuracy": 7.69,
+      "chars_typed": 0,
+      "mistakes": 0,
+      "text_length": 13
+    },
+    {
+      "date": "2026-02-26T11:20:20.418089",
+      "difficulty": "easy",
+      "planned_duration": 60,
+      "actual_duration": 8.04,
+      "speed": 0,
+      "accuracy": 14.29,
+      "chars_typed": 0,
+      "mistakes": 0,
+      "text_length": 14
+    },
+    {
+      "date": "2026-02-26T11:21:52.988937",
+      "difficulty": "easy",
+      "planned_duration": 60,
+      "actual_duration": 60.06,
+      "speed": 0,
+      "accuracy": 14.29,
+      "chars_typed": 0,
+      "mistakes": 0,
+      "text_length": 14
+    },
+    {
+      "date": "2026-02-26T11:31:06.655113",
+      "difficulty": "medium",
+      "planned_duration": 60,
+      "actual_duration": 10.63,
+      "speed": 186,
+      "accuracy": 96.97,
+      "chars_typed": 33,
+      "mistakes": 1,
+      "text_length": 33
+    },
+    {
+      "date": "2026-02-26T11:32:03.471231",
+      "difficulty": "hard",
+      "planned_duration": 60,
+      "actual_duration": 37.48,
+      "speed": 193,
+      "accuracy": 25.38,
+      "chars_typed": 121,
+      "mistakes": 89,
+      "text_length": 130
+    },
+    {
+      "date": "2026-02-26T12:50:56.406190",
+      "difficulty": "medium",
+      "speed": 119,
+      "accuracy": 46.34146341463415,
+      "time": 16.054749011993408
+    }
+  ],
+  "total_time": 131.47704577445984,
+  "total_tests": 5
+}
